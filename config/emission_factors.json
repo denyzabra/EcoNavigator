@@ -1,0 +1,190 @@
+{
+  "transport": {
+    "car_gasoline": {
+      "co2_kg_per_km": 0.192,
+      "description": "Average gasoline car emissions"
+    },
+    "car_diesel": {
+      "co2_kg_per_km": 0.171,
+      "description": "Average diesel car emissions"
+    },
+    "car_electric": {
+      "co2_kg_per_km": 0.053,
+      "description": "Electric car (grid average)"
+    },
+    "bus": {
+      "co2_kg_per_km": 0.089,
+      "description": "Public bus per passenger"
+    },
+    "train": {
+      "co2_kg_per_km": 0.041,
+      "description": "Electric train per passenger"
+    },
+    "motorcycle": {
+      "co2_kg_per_km": 0.113,
+      "description": "Average motorcycle"
+    },
+    "bicycle": {
+      "co2_kg_per_km": 0.0,
+      "description": "Zero direct emissions"
+    },
+    "walking": {
+      "co2_kg_per_km": 0.0,
+      "description": "Zero direct emissions"
+    },
+    "flight_domestic": {
+      "co2_kg_per_km": 0.255,
+      "description": "Domestic flight per passenger"
+    },
+    "flight_international": {
+      "co2_kg_per_km": 0.195,
+      "description": "Long-haul flight per passenger"
+    }
+  },
+  "energy": {
+    "electricity": {
+      "grid_average": {
+        "co2_kg_per_kwh": 0.475,
+        "description": "Global average grid mix"
+      },
+      "grid_coal": {
+        "co2_kg_per_kwh": 0.950,
+        "description": "Coal-heavy grid"
+      },
+      "grid_renewable": {
+        "co2_kg_per_kwh": 0.050,
+        "description": "Renewable-heavy grid"
+      },
+      "solar": {
+        "co2_kg_per_kwh": 0.045,
+        "description": "Solar panels lifecycle"
+      },
+      "wind": {
+        "co2_kg_per_kwh": 0.011,
+        "description": "Wind turbines lifecycle"
+      }
+    },
+    "natural_gas": {
+      "co2_kg_per_kwh": 0.202,
+      "description": "Natural gas heating"
+    },
+    "heating_oil": {
+      "co2_kg_per_kwh": 0.263,
+      "description": "Oil-based heating"
+    }
+  },
+  "food": {
+    "beef": {
+      "co2_kg_per_kg": 27.0,
+      "description": "Beef production (high impact)"
+    },
+    "lamb": {
+      "co2_kg_per_kg": 39.2,
+      "description": "Lamb production"
+    },
+    "pork": {
+      "co2_kg_per_kg": 12.1,
+      "description": "Pork production"
+    },
+    "chicken": {
+      "co2_kg_per_kg": 6.9,
+      "description": "Chicken production"
+    },
+    "fish_farmed": {
+      "co2_kg_per_kg": 5.1,
+      "description": "Farmed fish"
+    },
+    "eggs": {
+      "co2_kg_per_kg": 4.8,
+      "description": "Egg production"
+    },
+    "dairy_milk": {
+      "co2_kg_per_liter": 1.9,
+      "description": "Dairy milk"
+    },
+    "cheese": {
+      "co2_kg_per_kg": 13.5,
+      "description": "Cheese production"
+    },
+    "rice": {
+      "co2_kg_per_kg": 2.7,
+      "description": "Rice production (methane)"
+    },
+    "wheat": {
+      "co2_kg_per_kg": 1.4,
+      "description": "Wheat/bread"
+    },
+    "vegetables": {
+      "co2_kg_per_kg": 0.4,
+      "description": "Average vegetables"
+    },
+    "fruits": {
+      "co2_kg_per_kg": 0.5,
+      "description": "Average fruits"
+    },
+    "beans_lentils": {
+      "co2_kg_per_kg": 0.9,
+      "description": "Legumes (low impact)"
+    },
+    "tofu": {
+      "co2_kg_per_kg": 2.0,
+      "description": "Soy-based protein"
+    },
+    "plant_milk": {
+      "co2_kg_per_liter": 0.7,
+      "description": "Soy/oat milk"
+    }
+  },
+  "household": {
+    "water_heating": {
+      "co2_kg_per_kwh": 0.475,
+      "description": "Electric water heater (grid avg)"
+    },
+    "appliance_refrigerator": {
+      "co2_kg_per_year": 120,
+      "description": "Average fridge annual"
+    },
+    "appliance_washing_machine": {
+      "co2_kg_per_cycle": 0.6,
+      "description": "Per wash cycle"
+    },
+    "appliance_dryer": {
+      "co2_kg_per_cycle": 2.4,
+      "description": "Electric dryer per cycle"
+    }
+  },
+  "regional_grids": {
+    "US": {
+      "co2_kg_per_kwh": 0.417,
+      "name": "United States"
+    },
+    "UK": {
+      "co2_kg_per_kwh": 0.233,
+      "name": "United Kingdom"
+    },
+    "UG": {
+      "co2_kg_per_kwh": 0.025,
+      "name": "Uganda (hydro-heavy)"
+    },
+    "CN": {
+      "co2_kg_per_kwh": 0.555,
+      "name": "China (coal-heavy)"
+    },
+    "DE": {
+      "co2_kg_per_kwh": 0.338,
+      "name": "Germany"
+    },
+    "FR": {
+      "co2_kg_per_kwh": 0.056,
+      "name": "France (nuclear-heavy)"
+    },
+    "IN": {
+      "co2_kg_per_kwh": 0.708,
+      "name": "India"
+    },
+    "NO": {
+      "co2_kg_per_kwh": 0.013,
+      "name": "Norway (hydro-heavy)"
+    }
+  }
+}
